@@ -1,6 +1,6 @@
 Hi, I’m Krati Chauhan
 
-CA Finalist with 3 years of audit, tax and accounting & finance experience.
+Business Accounts Associate with 3 years of audit, tax and accounting & finance experience.
 Building finance projects in Excel and Python: revenue forecasting, risk report checks and revenue controls.
 Open to remote roles in FP&A, finance operations and risk analytics.
 
